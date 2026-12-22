@@ -1,0 +1,9 @@
+name: AnarchyCore
+version: 1.0
+main: vn.anarchy.AnarchyCore
+api-version: '1.21'
+commands:
+  rtpqueue:
+    description: Tim tran PvP ngau nhien tren ban do that
+    aliases: [rtpq]
+    usage: /rtpqueue
